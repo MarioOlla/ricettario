@@ -1,0 +1,42 @@
+<div>
+    <h2>
+        {{ricetta.titolo}}
+    </h2>
+</div>
+<h3>
+    <strong>Categoria:</strong> {{ricetta.categoria}}
+</h3>
+<pre>
+    <strong>Difficoltà:</strong> {{ricetta.difficolta}}
+    <strong>Tempo d'esecuzione:</strong> {{ricetta.tempoDiEsecuzione | time}}
+
+    {{ricetta.descrizione}}
+</pre>
+<div class="dosage-container">
+    <div style="display: flex; flex-direction: row; align-items: center;">
+        Prepara per
+        <p style="display: flex; flex-direction: column; align-items: center; width: min-content;">
+            <button class="clickable arrow-button" (click)="aumentaNumeroPorzioni()">
+                <img class="arrow-icon" src="icons/arrow_drop_up.svg">
+            </button>
+            {{numeroPorzioni}}
+            <button class="clickable arrow-button" (click)="riduciNumeroPorzioni()">
+                <img class="arrow-icon" src="icons/arrow_drop_down.svg">
+            </button>
+        </p>
+        persone
+
+        <input type="hidden" id="numeroPorzioni" name="numeroPorzioni" [(ngModel)]="numeroPorzioni" min="1" max="10">
+    </div>
+    <ul>
+        @for (ingrediente of ricetta.ingredienti; track $index) {
+        <li>
+            {{ingrediente.nome}} ({{getQuantitaTot(ingrediente)}} {{ingrediente.unita}})
+        </li>
+        }
+    </ul>
+</div>
+<pre>
+    <strong>Procedimento:</strong> 
+    {{ricetta.procedimento}}
+</pre>

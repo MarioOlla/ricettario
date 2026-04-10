@@ -1,0 +1,5 @@
+<div class="card-container">
+    @for (ricetta of ricette; track ricetta.id) {
+        <app-ricetta-card class="clickable" [ricetta]="ricetta" (click)="vaiADettaglio(ricetta.id)" ></app-ricetta-card>
+    }
+</div>

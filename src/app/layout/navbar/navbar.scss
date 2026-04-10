@@ -1,0 +1,19 @@
+.navbar-container{
+    padding: 0 1rem 0 32px;
+    height: 80px;
+    background-image: linear-gradient(#f5c62a, #f5d02a, #f5b82a);
+    border-bottom-left-radius: 0.5rem;
+    border-bottom-right-radius: 0.5rem;
+    border: solid 1px #977f16;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.sidenav-toggle{
+    border: none;
+    background-color: transparent;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+}

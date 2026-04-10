@@ -1,0 +1,30 @@
+.card-container {
+    padding: 1rem;
+    display: grid;
+    overflow: hidden;
+    height: fit-content;
+}
+
+@media (min-width: 1081px) {
+    .card-container {
+        grid-template-columns: 25% 25% 25% 25%;
+    }
+}
+
+@media (max-width: 1080px) and (min-width: 801px) {
+    .card-container {
+        grid-template-columns: 33% 33% 33%;
+    }
+}
+
+@media (max-width: 800px) and (min-width: 481px) {
+    .card-container {
+        grid-template-columns: 50% 50%;
+    }
+}
+
+@media (max-width: 480px) {
+    .card-container {
+        grid-template-columns: 100%;
+    }
+}

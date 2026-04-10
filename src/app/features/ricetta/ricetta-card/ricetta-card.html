@@ -1,0 +1,20 @@
+<div class="shadow card-body" >
+    <div class="card-header">
+        <h4 >{{ricetta.titolo}}</h4>
+        <span>{{ricetta.descrizione}}</span>
+    </div>
+    <div class="card-content">
+        Ingredienti: {{ricetta.ingredienti | listaIngredienti}}
+    </div>
+    <div class="card-footer">
+        Categoria: {{ricetta.categoria}}
+        <br>
+        Tempo: {{ricetta.tempoDiEsecuzione | time}}
+        <br>
+        Difficoltà: <span style="color: ivory; padding: 0.05rem 0.25rem; border-radius: 0.25rem;" [ngStyle]="{
+            'background': ricetta.difficolta === 'Facile' ? '#75df46' : 
+            ricetta.difficolta === 'Intermedia' ? '#ffdf71': '#ff8e63'}">
+            {{ricetta.difficolta}}
+        </span>
+    </div>
+</div>
